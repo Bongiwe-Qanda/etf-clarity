@@ -11,7 +11,7 @@ def remove_duplicates(df):
 
 def convert_data_format(df):
     df = df.reset_index()
-    df['Date'] = pd.to_datetime(df['Date'])
+    df['Date'] = pd.to_datetime(df['Date']).dt.date
     return df
 
 def drop_stock_splits(df):
