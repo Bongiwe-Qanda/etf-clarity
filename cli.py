@@ -14,7 +14,7 @@ def main():
 
     monthly_investment = float(input("How much do you want to invest per month? "))
     years = int(input("How many years do you want to invest for? "))
-    annual_interest_rate = explained["return_1y"]
+    annual_interest_rate = explained["cagr"]
     calculate_scenario(monthly_investment,years,annual_interest_rate)
 
 main()
