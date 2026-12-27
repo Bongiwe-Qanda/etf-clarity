@@ -24,7 +24,7 @@ def fetch_etf_data(ticker):
     data.to_csv(local_path)
     print(f"Fetched data for {ticker} saved to {local_path}")
 
-    # save_to_s3(ticker, local_path)  # re-enable on EC2 once an IAM role is attached
+    save_to_s3(ticker, local_path)
 
     return data
 
