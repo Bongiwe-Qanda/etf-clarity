@@ -7,5 +7,6 @@ CREATE TABLE IF NOT EXISTS etf_prices (
     low NUMERIC(10,2),
     close NUMERIC(10,2),
     volume BIGINT,
-    dividends NUMERIC(10,2)
+    dividends NUMERIC(10,2),
+    UNIQUE (ticker, date)
 );

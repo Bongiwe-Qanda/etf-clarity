@@ -17,6 +17,7 @@ def load_etf_data(df,ticker):
         cursor.execute("""
     INSERT INTO etf_prices (ticker, date, open, high, low, close, volume, dividends)
     VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+    ON CONFLICT (ticker, date) DO NOTHING
 """, (ticker, row['Date'], row['Open'], row['High'], row['Low'], row['Close'], row['Volume'], row['Dividends']))
         
     connection.commit()
